@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#123c35">
+<meta name="description" content="The official website of St. Augustine SS Kasega, Uganda.">
+<title>St. Augustine SS Kasega</title>
+<style>
+:root{--green:#123c35;--green2:#1d5b4e;--gold:#e9b84b;--cream:#f7f5ef;--ink:#182521;--muted:#66736e;--white:#fff;--line:#e4e8e2}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:82px}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.65}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{width:min(1120px,92%);margin:auto}
+.topbar{background:var(--green);color:#e9f1ed;padding:8px 0;font-size:13px}
+.topbar .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.navrow{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;color:var(--green)}
+.mark{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--green);border:3px solid var(--gold);color:#fff;font-weight:900}
+.brand small{display:block;font-size:11px;letter-spacing:2px;color:var(--muted);font-weight:700}
+nav{display:flex;align-items:center;gap:20px;font-size:14px;font-weight:700}
+nav a:hover{color:var(--green2)}
+.navbtn{display:none;border:0;background:var(--green);color:#fff;padding:10px 13px;border-radius:8px;font-size:20px}
+.hero{background:linear-gradient(125deg,#103a32,#1b594b);color:#fff;padding:72px 0 66px;overflow:hidden;position:relative}
+.hero:after{content:"";position:absolute;width:380px;height:380px;border:1px solid #ffffff24;border-radius:50%;right:-90px;top:-110px;box-shadow:0 0 0 50px #ffffff08,0 0 0 100px #ffffff06}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:42px;position:relative;z-index:1}
+.eyebrow{color:var(--gold);font-size:12px;letter-spacing:2px;font-weight:800}
+h1,h2,h3,p{margin-top:0}
+h1{font-size:clamp(38px,6vw,66px);line-height:1.08;margin:18px 0;font-weight:900;letter-spacing:-1.5px}
+h1 em,h2 em{color:var(--gold);font-style:normal}
+.hero p{max-width:590px;color:#dce8e2;font-size:17px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;padding:12px 20px;border-radius:8px;font-weight:800;font-size:14px}
+.btn.gold{background:var(--gold);color:#1d2b24}
+.btn.outline{border:1px solid #ffffff80;color:#fff}
+.hero-panel{min-height:280px;border:1px solid #ffffff45;border-radius:22px;background:linear-gradient(145deg,#ffffff19,#ffffff06);display:grid;place-items:center;text-align:center;padding:26px}
+.hero-seal{width:138px;height:138px;border:4px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:#fff;font-size:35px;font-weight:900;box-shadow:0 0 0 10px #ffffff0b}
+.hero-panel p{margin:20px 0 0;font-size:12px;letter-spacing:2px;font-weight:800}
+section{padding:68px 0}
+.section-head{max-width:680px;margin-bottom:30px}
+.kicker{color:var(--green2);font-size:12px;letter-spacing:2px;font-weight:900}
+h2{font-size:clamp(29px,4vw,43px);line-height:1.15;margin:10px 0 14px;letter-spacing:-.7px}
+.lead{color:var(--muted);font-size:16px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.about-copy{font-size:16px;color:#4e5b55}
+.values{display:grid;gap:12px}
+.value{border:1px solid var(--line);border-radius:13px;padding:19px 20px;background:var(--cream)}
+.value b{display:block;color:var(--green);margin-bottom:5px}
+.value p{margin:0;color:var(--muted)}
+.soft{background:var(--cream)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
+.card .num{font-size:12px;color:var(--green2);font-weight:900;letter-spacing:1px}
+.card h3{margin:9px 0 8px;color:var(--green);font-size:20px}
+.card p{margin:0;color:var(--muted);font-size:14px}
+.team{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.person{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid var(--line);padding:18px;border-radius:13px}
+.avatar{width:58px;height:58px;flex:0 0 58px;border-radius:50%;background:#e5eee8;color:var(--green);display:grid;place-items:center;font-weight:900;font-size:18px}
+.person h3{font-size:17px;margin:0 0 3px}
+.person p{font-size:13px;color:var(--muted);margin:0}
+.photo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.photo{min-height:155px;border-radius:14px;background:linear-gradient(135deg,#e8eee9,#d5e3da);display:grid;place-items:center;text-align:center;padding:18px;color:var(--green);font-weight:800;border:1px dashed #a8bdb0}
+.photo span{display:block;font-size:30px;margin-bottom:8px}
+.notice{background:var(--green);color:#fff;border-radius:18px;padding:32px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.notice h2{margin:0 0 10px}
+.notice p{color:#d9e6df;margin:0}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.contact{border:1px solid var(--line);border-radius:13px;padding:22px}
+.contact h3{color:var(--green);margin:8px 0}
+.contact p{color:var(--muted);margin:0;font-size:14px}
+footer{background:#0d2d27;color:#dbe7e1;padding:34px 0}
+.footrow{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer strong{color:#fff}
+footer small{color:#b9c9c1}
+#top{position:fixed;right:16px;bottom:16px;z-index:15;border:0;background:var(--gold);color:#1b2c24;border-radius:50%;width:45px;height:45px;font-size:20px;font-weight:900;display:none;box-shadow:0 5px 18px #0002}
+@media(max-width:760px){
+ .navbtn{display:block}
+ nav{display:none;position:absolute;left:0;right:0;top:76px;background:#fff;padding:18px 4%;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:14px}
+ nav.open{display:flex}
+ .hero{padding:52px 0}
+ .hero-grid,.about-grid{grid-template-columns:1fr}
+ .hero-panel{min-height:210px}
+ .cards,.photo-grid,.contact-grid{grid-template-columns:1fr 1fr}
+ .team{grid-template-columns:1fr}
+ .notice{display:block;padding:25px}
+ .notice .btn{margin-top:20px}
+}
+@media(max-width:480px){.cards,.photo-grid,.contact-grid{grid-template-columns:1fr}.topbar .wrap{justify-content:center;text-align:center}.brand{font-size:14px}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>St. Augustine SS Kasega · Uganda</span><span>Integrity Matters</span></div></div>
+<header>
+  <div class="wrap navrow">
+    <a class="brand" href="#home"><span class="mark">SA</span><span>ST. AUGUSTINE SS<small>KASEGA</small></span></a>
+    <button class="navbtn" id="navbtn" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#about">Our School</a><a href="#learning">Learning</a><a href="#campus">Campus Life</a><a href="#teachers">Teachers</a><a href="#news">News</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="home">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">WELCOME TO OUR SCHOOL</div>
+      <h1>A place to learn.<br><em>A future to shape.</em></h1>
+      <p>Welcome to St. Augustine SS Kasega. We are a school community committed to learning, character, discipline and preparing students for a brighter future.</p>
+      <div class="actions"><a class="btn gold" href="#about">Discover our school ↓</a><a class="btn outline" href="#contact">Contact us</a></div>
+    </div>
+    <div class="hero-panel"><div><div class="hero-seal">SA</div><p>ST. AUGUSTINE SS KASEGA</p></div></div>
+  </div>
+</section>
+<section id="about">
+  <div class="wrap about-grid">
+    <div class="section-head">
+      <div class="kicker">A SCHOOL COMMUNITY</div>
+      <h2>Rooted in purpose.<br><em>Growing together.</em></h2>
+      <p class="about-copy">St. Augustine SS Kasega is a learning community in Uganda. Our aim is to support students in developing knowledge, good character and the confidence to contribute positively to society.</p>
+      <p class="about-copy">This website shares information about our school, learning, campus life and school activities.</p>
+    </div>
+    <div class="values">
+      <div class="value"><b>OUR MOTTO</b><p>Integrity Matters</p></div>
+      <div class="value"><b>OUR VALUES</b><p>Integrity · Discipline · Respect · Hard Work</p></div>
+      <div class="value"><b>OUR PURPOSE</b><p>Growing minds, building character and inspiring a brighter tomorrow.</p></div>
+    </div>
+  </div>
+</section>
+<section class="soft" id="learning">
+  <div class="wrap">
+    <div class="section-head"><div class="kicker">LEARNING AT ST. AUGUSTINE</div><h2>Curiosity opens <em>doors.</em></h2><p class="lead">Learning is strengthened through classroom study, practical activities and the support of our school community.</p></div>
+    <div class="cards">
+      <article class="card"><span class="num">01 / STUDY</span><h3>Academic Learning</h3><p>Building knowledge, skills and a strong foundation for future opportunities.</p></article>
+      <article class="card"><span class="num">02 / PRACTICE</span><h3>Practical Education</h3><p>Encouraging students to explore, ask questions and learn through practice.</p></article>
+      <article class="card"><span class="num">03 / CHARACTER</span><h3>Personal Growth</h3><p>Promoting responsibility, respect, confidence and integrity.</p></article>
+    </div>
+  </div>
+</section>
+<section id="campus">
+  <div class="wrap">
+    <div class="section-head"><div class="kicker">LIFE ON CAMPUS</div><h2>A community in <em>motion.</em></h2><p class="lead">School facilities and activities help students learn, participate and grow together.</p></div>
+    <div class="cards">
+      <article class="card"><span class="num">FACILITY</span><h3>School Library</h3><p>Learning and research resources.</p></article>
+      <article class="card"><span class="num">FACILITY</span><h3>Classrooms</h3><p>Spaces for teaching and learning.</p></article>
+      <article class="card"><span class="num">FACILITY</span><h3>Science Laboratory</h3><p>Supporting practical science learning.</p></article>
+    </div>
+    <div style="height:28px"></div>
+    <div class="cards">
+      <article class="card"><span class="num">TEAM SPIRIT</span><h3>Football</h3><p>Building teamwork, discipline and fitness.</p></article>
+      <article class="card"><span class="num">TEAM SPIRIT</span><h3>Netball</h3><p>Encouraging cooperation and sportsmanship.</p></article>
+      <article class="card"><span class="num">TEAM SPIRIT</span><h3>Volleyball</h3><p>Developing skill and a spirit of fair play.</p></article>
+    </div>
+  </div>
+</section>
+<section class="soft" id="teachers">
+  <div class="wrap">
+    <div class="section-head"><div class="kicker">OUR PEOPLE</div><h2>Meet our <em>teachers.</em></h2><p class="lead">Our teachers and staff support students throughout their learning journey.</p></div>
+    <div class="team">
+      <div class="person"><div class="avatar">KS</div><div><h3>Tr Karule Steven</h3><p>Teacher</p></div></div>
+      <div class="person"><div class="avatar">KB</div><div><h3>Tr Kalunda Brian</h3><p>Teacher</p></div></div>
+    </div>
+  </div>
+</section>
+<section id="gallery">
+  <div class="wrap">
+    <div class="section-head"><div class="kicker">SCHOOL GALLERY</div><h2>Moments from <em>our community.</em></h2><p class="lead">Add school photographs to your website folder and update this gallery as the school shares approved pictures.</p></div>
+    <div class="photo-grid">
+      <div class="photo"><div><span>🏫</span>Main School Building</div></div>
+      <div class="photo"><div><span>⚽</span>Sports Activities</div></div>
+      <div class="photo"><div><span>📚</span>Learning at School</div></div>
+    </div>
+  </div>
+</section>
+<section class="soft" id="news">
+  <div class="wrap">
+    <div class="section-head"><div class="kicker">FROM OUR SCHOOL</div><h2>News, moments <em>& more.</em></h2><p class="lead">Official announcements and school events will be shared here.</p></div>
+    <div class="cards">
+      <article class="card"><span class="num">ANNOUNCEMENTS</span><h3>School Updates</h3><p>Check with the school for the latest official announcements.</p></article>
+      <article class="card"><span class="num">EVENTS</span><h3>School Events</h3><p>Information about school activities and events can be added here.</p></article>
+      <article class="card"><span class="num">ACHIEVEMENTS</span><h3>Celebrating Success</h3><p>Recognising the efforts and achievements of our school community.</p></article>
+    </div>
+  </div>
+</section>
+<section id="admissions">
+  <div class="wrap">
+    <div class="notice"><div><div class="kicker">JOIN OUR COMMUNITY</div><h2>Take the next step with<br><em>St. Augustine.</em></h2><p>For admissions information, please contact the school directly.</p></div><a class="btn gold" href="#contact">Contact the school →</a></div>
+  </div>
+</section>
+<section class="soft" id="contact">
+  <div class="wrap">
+    <div class="section-head"><div class="kicker">WE'D LOVE TO HEAR FROM YOU</div><h2>Contact our <em>school.</em></h2><p class="lead">St. Augustine SS Kasega, Uganda.</p></div>
+    <div class="contact-grid">
+      <div class="contact"><div class="kicker">LOCATION</div><h3>St. Augustine SS Kasega</h3><p>Uganda</p></div>
+      <div class="contact"><div class="kicker">PHONE</div><h3>Call the school</h3><p>Official telephone number to be added.</p></div>
+      <div class="contact"><div class="kicker">EMAIL</div><h3>Email the school</h3><p>Official email address to be added.</p></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap footrow"><div><strong>ST. AUGUSTINE SS KASEGA</strong><br><small>INTEGRITY MATTERS</small></div><small>© <span id="year"></span> St. Augustine SS Kasega · Uganda</small></div></footer>
+<button id="top" aria-label="Back to top">↑</button>
+<script>
+const menuButton=document.getElementById('navbtn');
+const nav=document.getElementById('nav');
+menuButton.addEventListener('click',()=>{const opened=nav.classList.toggle('open');menuButton.setAttribute('aria-expanded',opened?'true':'false');menuButton.textContent=opened?'✕':'☰';});
+nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{nav.classList.remove('open');menuButton.setAttribute('aria-expanded','false');menuButton.textContent='☰';}));
+document.getElementById('year').textContent=new Date().getFullYear();
+const topButton=document.getElementById('top');
+window.addEventListener('scroll',()=>{topButton.style.display=window.scrollY>300?'block':'none';},{passive:true});
+topButton.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+</script>
+</body>
+</html>
